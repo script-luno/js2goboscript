@@ -1,17 +1,9 @@
-const fileInput = document.getElementById('fileInput');
-fileInput.addEventListener('change', function(event) {
-    const file = event.target.files[0]; // 選ばれたファイル
-    if (file) {
-        // 1. FileReaderの設計図からインスタンス（実体）を作る
-        const reader = new FileReader();
-        // 2. ファイルの読み込みが「完了したとき」の動きをあらかじめ決めておく
-        reader.onload = function(e) {
-            // e.target.result の中にファイルの中身（テキストデータ）が入っている
-            const fileContent = e.target.result;
-            console.log("ファイルの中身：", fileContent);
-            alert("ファイルの中身をコンソールに読み込みました！");
-        };
-        // 3. ファイルをテキストとして読み込み開始する
-        reader.readAsText(file, 'UTF-8'); // 文字コード（UTF-8など）を指定できます
-    };
+const messageBox = document.getElementById('messageBox');
+const checkButton = document.getElementById('checkButton');
+checkButton.addEventListener('click', function() {
+    // .value で中身の文字列を取り出す
+    const textData = messageBox.value;
+    // コンソールに表示してみる（改行もそのまま維持されます）
+    console.log(textData);
+    alert("コンソールにテキストを出力しました！");
 });

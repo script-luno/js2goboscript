@@ -6,15 +6,10 @@
 </head>
 <body>
     <h1>js2goboScript0.0.0</h1>
-    
-    <!-- ファイルを開くボタン -->
-    <label style="display: inline-block; padding: 10px 20px; background-color: #007bff; color: white; border-radius: 4px; cursor: pointer;">
-      ファイルを選択
-      <input type="file" id="fileInput" style="display: none;">
-    </label>
-
+    <button id="checkButton">GoboLpをコンパイラする</button>
+    <textarea id="messageBox" rows="5" cols="40" placeholder="ここに入力してください（改行もできます）"></textarea>
     <!-- ★ここで別のJSファイルを読み込む -->
      <script src="mein.js"></script>
-    <script type="module" src="GoboLp.js"></script><!-- <script type="module" src="main.js"></script> -->
+    <script type="module" src="GoboLp.js"></script>
 </body>
 </html>
